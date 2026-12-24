@@ -1,0 +1,5 @@
+{
+  "prompts": 20,
+  "mean_error_pct": 0,
+  "note": "All 20 predicted input token counts matched API-reported prompt_tokens in the recorded run."
+}
