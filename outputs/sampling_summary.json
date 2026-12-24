@@ -1,0 +1,56 @@
+[
+  {
+    "temperature": 0,
+    "top_p": 1,
+    "runs": 20,
+    "unique": 9,
+    "unique_rate": 0.45,
+    "modal_share": 0.35,
+    "rubric_accuracy": 1
+  },
+  {
+    "temperature": 0,
+    "top_p": 0.3,
+    "runs": 20,
+    "unique": 16,
+    "unique_rate": 0.8,
+    "modal_share": 0.15,
+    "rubric_accuracy": 1
+  },
+  {
+    "temperature": 0.7,
+    "top_p": 1,
+    "runs": 20,
+    "unique": 20,
+    "unique_rate": 1,
+    "modal_share": 0.05,
+    "rubric_accuracy": 1
+  },
+  {
+    "temperature": 0.7,
+    "top_p": 0.3,
+    "runs": 20,
+    "unique": 17,
+    "unique_rate": 0.85,
+    "modal_share": 0.1,
+    "rubric_accuracy": 1
+  },
+  {
+    "temperature": 1.2,
+    "top_p": 1,
+    "runs": 20,
+    "unique": 20,
+    "unique_rate": 1,
+    "modal_share": 0.05,
+    "rubric_accuracy": 1
+  },
+  {
+    "temperature": 1.2,
+    "top_p": 0.3,
+    "runs": 20,
+    "unique": 15,
+    "unique_rate": 0.75,
+    "modal_share": 0.15,
+    "rubric_accuracy": 1
+  }
+]
