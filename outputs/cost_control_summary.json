@@ -1,0 +1,10 @@
+{
+  "requests": 100,
+  "hits": 80,
+  "misses": 20,
+  "hit_rate": 0.8,
+  "measured_api_spend_usd": 0.00658775,
+  "baseline_accuracy": 1,
+  "routed_accuracy": 1,
+  "note": "Spend uses configured starter PRICES constants; revalidate against current provider pricing. Accuracy is a 10-case keyword answer-key check."
+}
