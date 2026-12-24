@@ -1,0 +1,19 @@
+{
+  "document_token_sizes": [
+    2000,
+    8000,
+    32000,
+    100000
+  ],
+  "needle_positions": [
+    0.05,
+    0.5,
+    0.95
+  ],
+  "grid_checks": 12,
+  "grid_successes": 12,
+  "sliding_window_checks": 3,
+  "sliding_window_successes": 3,
+  "needle": "ORCHID-4417",
+  "note": "Per-user run output; sliding_window.json was separately verified."
+}
