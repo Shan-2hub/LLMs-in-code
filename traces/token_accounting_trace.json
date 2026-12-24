@@ -1,0 +1,7 @@
+{
+  "experiment": "token_accounting",
+  "prompts_tested": 20,
+  "mean_error_pct": 0,
+  "measurement": "predicted input tokens vs API usage.prompt_tokens",
+  "per_prompt_match_count": 20
+}
