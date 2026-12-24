@@ -1,0 +1,11 @@
+{
+  "answer": "The weather in Chennai is currently clear with a temperature of 21°C.\n\nAdditionally, 250 USD is equivalent to 20,800 INR at a conversion rate of 83.2.",
+  "trace": [
+    {"assistant_calls": [
+      {"id": "call_QWr5zWomWLc2PJ9kZU7JwbYH", "name": "get_weather", "arguments": "{\"city\": \"Chennai\"}"},
+      {"id": "call_HxqaPHPV4YGnfNwfoXlHzx0G", "name": "fx", "arguments": "{\"amount\": 250, \"frm\": \"USD\", \"to\": \"INR\"}"}
+    ]},
+    {"tool_result": {"tool_call_id": "call_QWr5zWomWLc2PJ9kZU7JwbYH", "content": "{\"city\": \"Chennai\", \"temperature_c\": 21, \"condition\": \"clear\", \"source\": \"mock\"}"}},
+    {"tool_result": {"tool_call_id": "call_HxqaPHPV4YGnfNwfoXlHzx0G", "content": "{\"amount\": 250, \"from\": \"USD\", \"to\": \"INR\", \"rate\": 83.2, \"result\": 20800.0}"}}
+  ]
+}
