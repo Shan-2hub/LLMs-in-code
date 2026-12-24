@@ -1,0 +1,17 @@
+[
+  {
+    "position": 0.05,
+    "success": true,
+    "answer": "ORCHID-4417"
+  },
+  {
+    "position": 0.5,
+    "success": true,
+    "answer": "The internal build code for release 7 is ORCHID-4417."
+  },
+  {
+    "position": 0.95,
+    "success": true,
+    "answer": "The internal build code for release 7 is ORCHID-4417."
+  }
+]
